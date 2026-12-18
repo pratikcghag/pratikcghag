@@ -12,10 +12,10 @@ Currently Technical Lead at **KognitoAI Solutions**, where I lead enterprise eng
 
 | Repository | What It Solves | Core Stack |
 | :--- | :--- | :--- |
-| [**SqlMigrationGuard**](https://github.com/pratikghag1089/SqlMigrationGuard) | Zero-dependency `.NET` global tool (`sqlguard`), SARIF CI gate, and stdio MCP server that catches destructive/locking SQL Server & EF Core migration hazards before deploy. | `.NET 9` · `EF Core` · `SQL Server` · `SARIF` · `MCP` · `xUnit` |
-| [**LedgerPulse**](https://github.com/pratikghag1089/LedgerPulse) | Fault-tolerant financial reconciliation & ACID transactional outbox engine with payload-hashed idempotency, DLQ replay, and a live Blazor Chaos Simulator. | `.NET 9` · `Blazor` · `SQL Server` · `xUnit` · `OpenTelemetry` · `Terraform` |
-| [**StranglerKit**](https://github.com/pratikghag1089/StranglerKit) | Zero-risk legacy ERP Strangler-Fig & shadow-traffic parity proxy with deep semantic JSON diffing, canary traffic splitting, and automatic circuit-breaker rollback. | `.NET 9` · `Blazor` · `xUnit` · `Docker` |
-| [**azure-dotnet-terraform-blueprint**](https://github.com/pratikghag1089/azure-dotnet-terraform-blueprint) | Production modular Terraform IaC blueprint for enterprise `.NET 9` + Azure SQL apps with Managed Identity, Key Vault RBAC, zero-downtime staging slots, and OIDC CI/CD. | `Terraform` · `Azure` · `Azure SQL` · `Key Vault` · `GitHub Actions` |
+| [**SqlMigrationGuard**](https://github.com/pratikcghag/SqlMigrationGuard) | Zero-dependency `.NET` global tool (`sqlguard`), SARIF CI gate, and stdio MCP server that catches destructive/locking SQL Server & EF Core migration hazards before deploy. | `.NET 9` · `EF Core` · `SQL Server` · `SARIF` · `MCP` · `xUnit` |
+| [**LedgerPulse**](https://github.com/pratikcghag/LedgerPulse) | Fault-tolerant financial reconciliation & ACID transactional outbox engine with payload-hashed idempotency, DLQ replay, and a live Blazor Chaos Simulator. | `.NET 9` · `Blazor` · `SQL Server` · `xUnit` · `OpenTelemetry` · `Terraform` |
+| [**StranglerKit**](https://github.com/pratikcghag/StranglerKit) | Zero-risk legacy ERP Strangler-Fig & shadow-traffic parity proxy with deep semantic JSON diffing, canary traffic splitting, and automatic circuit-breaker rollback. | `.NET 9` · `Blazor` · `xUnit` · `Docker` |
+| [**azure-dotnet-terraform-blueprint**](https://github.com/pratikcghag/azure-dotnet-terraform-blueprint) | Production modular Terraform IaC blueprint for enterprise `.NET 9` + Azure SQL apps with Managed Identity, Key Vault RBAC, zero-downtime staging slots, and OIDC CI/CD. | `Terraform` · `Azure` · `Azure SQL` · `Key Vault` · `GitHub Actions` |
 
 ---
 
