@@ -1,6 +1,6 @@
 ### Pratik C. Ghag
 
-**Technical Lead** · 11 years building enterprise **.NET, Blazor, SQL Server & Azure** software that has to work in production — platforms people rely on every day to run fleets, modernize ERPs, manage document workflows, and publish at scale.
+**Technical Lead** · 12+ years building enterprise **.NET, Blazor, SQL Server & Azure** software that has to work in production — platforms people rely on every day to run fleets, modernize ERPs, manage document workflows, and publish at scale.
 
 Currently Technical Lead at **KognitoAI Solutions**, where I lead enterprise engineering and drive practical AI-assisted delivery — not prototypes, **production systems with tests, reconciliation, observability, and repeatable infrastructure.**
 
