@@ -4,7 +4,7 @@
 
 Currently Technical Lead at **KognitoAI Solutions**, where I lead enterprise engineering and drive practical AI-assisted delivery — not prototypes, **production systems with tests, reconciliation, observability, and repeatable infrastructure.**
 
-📍 Mumbai, India · 🔗 [LinkedIn](https://www.linkedin.com/in/pratik-ghag/) · 🌐 [Portfolio](https://pratik-ghag.netlify.app/) · ✉️ [pratikghag1089@gmail.com](mailto:pratikghag1089@gmail.com)
+📍 Mumbai, India · 🔗 [LinkedIn](https://www.linkedin.com/in/pratik-ghag/) · ✉️ [pratikghag1089@gmail.com](mailto:pratikghag1089@gmail.com)
 
 ---
 
