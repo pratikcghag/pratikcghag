@@ -1,34 +1,56 @@
 ### Pratik C. Ghag
 
-**Technical Lead** · 12+ years building enterprise **.NET, Blazor, SQL Server & Azure** software that has to work in production — platforms people rely on every day to run fleets, modernize ERPs, manage document workflows, and publish at scale.
+Technical Lead at **KognitoAI Solutions** in Mumbai. For 12+ years I have built .NET, SQL Server and Azure systems, mostly ERP, public-sector and content management software.
 
-Currently Technical Lead at **KognitoAI Solutions**, where I lead enterprise engineering and drive practical AI-assisted delivery — not prototypes, **production systems with tests, reconciliation, observability, and repeatable infrastructure.**
-
-📍 Mumbai, India · 🔗 [LinkedIn](https://www.linkedin.com/in/pratik-ghag/) · ✉️ [pratikghag1089@gmail.com](mailto:pratikghag1089@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/pratik-ghag/) · [pratikghag1089@gmail.com](mailto:pratikghag1089@gmail.com)
 
 ---
 
-### Featured Systems
+### SqlMigrationGuard
 
-| Repository | What It Solves | Core Stack |
-| :--- | :--- | :--- |
-| [**SqlMigrationGuard**](https://github.com/pratikcghag/SqlMigrationGuard) | Zero-dependency `.NET` global tool (`sqlguard`), SARIF CI gate, and stdio MCP server that catches destructive/locking SQL Server & EF Core migration hazards before deploy. | `.NET 9` · `EF Core` · `SQL Server` · `SARIF` · `MCP` · `xUnit` |
-| [**LedgerPulse**](https://github.com/pratikcghag/LedgerPulse) | Fault-tolerant financial reconciliation & ACID transactional outbox engine with payload-hashed idempotency, DLQ replay, and a live Blazor Chaos Simulator. | `.NET 9` · `Blazor` · `SQL Server` · `xUnit` · `OpenTelemetry` · `Terraform` |
-| [**StranglerKit**](https://github.com/pratikcghag/StranglerKit) | Zero-risk legacy ERP Strangler-Fig & shadow-traffic parity proxy with deep semantic JSON diffing, canary traffic splitting, and automatic circuit-breaker rollback. | `.NET 9` · `Blazor` · `xUnit` · `Docker` |
-| [**azure-dotnet-terraform-blueprint**](https://github.com/pratikcghag/azure-dotnet-terraform-blueprint) | Production modular Terraform IaC blueprint for enterprise `.NET 9` + Azure SQL apps with Managed Identity, Key Vault RBAC, zero-downtime staging slots, and OIDC CI/CD. | `Terraform` · `Azure` · `Azure SQL` · `Key Vault` · `GitHub Actions` |
+[![NuGet](https://img.shields.io/nuget/v/SqlMigrationGuard.svg)](https://www.nuget.org/packages/SqlMigrationGuard)
+[![Downloads](https://img.shields.io/nuget/dt/SqlMigrationGuard.svg)](https://www.nuget.org/packages/SqlMigrationGuard)
+[![CI](https://github.com/pratikcghag/SqlMigrationGuard/actions/workflows/ci.yml/badge.svg)](https://github.com/pratikcghag/SqlMigrationGuard/actions/workflows/ci.yml)
+
+Finds EF Core, SQL Server and PostgreSQL migrations that lock tables, lose data or break a rolling deploy, before they merge.
+
+This line can pass code review and every local test:
+
+```csharp
+migrationBuilder.DropColumn(name: "LegacyStatus", table: "Orders");
+```
+
+During the deploy, the old version of the app is still running and still reading that column. SqlMigrationGuard stops the build:
+
+```text
+error SMG002: Forward migration drops column 'LegacyStatus'. Remove all application
+references and deploy first, then drop the column in a subsequent migration.
+```
+
+It checks 20 rules and runs as a [command line tool](https://www.nuget.org/packages/SqlMigrationGuard), a [Roslyn analyzer](https://www.nuget.org/packages/SqlMigrationGuard.Analyzers) in your IDE, a [GitHub Action](https://github.com/marketplace/actions/sqlmigrationguard) and an MCP server. **[See the code](https://github.com/pratikcghag/SqlMigrationGuard)** or **[browse the rules](https://pratikcghag.github.io/SqlMigrationGuard/)**.
 
 ---
 
-### Engineering Principles
+### Selected Work
 
-- **Production rigor over prototypes:** Idempotency keys, transactional outboxes, penny-exact decimal math, and automated test suites belong in v1 — not "later."
-- **Evolutionary modernization over big-bang rewrites:** Prove mathematical parity with shadow traffic and circuit breakers before flipping production load off legacy systems.
-- **Pragmatic AI velocity:** Use AI daily to compress delivery timelines while keeping deterministic tests, strict schemas, and Infrastructure-as-Code as the source of truth.
+- **Manufacturing ERP (current).** Estimating, work orders and jobs, built with .NET, React, Next.js and PostgreSQL and deployed in containers on Azure Kubernetes Service. I work on features, API design and performance problems.
+- **Emergency response app for a state police force.** Citizens use it to send an SOS, report incidents and get travel safety help on Android and iOS. Built with Xamarin.Forms, ASP.NET Web API and SQL Server.
+- **Content management systems for an oil company and an international airport.** Built with ASP.NET. The oil company's system has more than 30 configurable modules, plus recruitment forms and online radio.
 
 ---
 
-### Core Stack
+### Also Here
 
-- **Backend & Data:** C#, .NET 9 / ASP.NET Core, EF Core, SQL Server (T-SQL), REST APIs, xUnit, OpenTelemetry
-- **Frontend:** Blazor, React, Angular, TypeScript
-- **Cloud & Delivery:** Microsoft Azure (App Service, Azure SQL, Key Vault, App Insights, DevOps), Terraform, Bicep, Docker, GitHub Actions
+| Project | What it does |
+| :--- | :--- |
+| [**StranglerKit**](https://github.com/pratikcghag/StranglerKit) | An HTTP proxy that checks a rewritten service against the old one using real requests, and rolls back when the answers differ |
+| [**LedgerPulse**](https://github.com/pratikcghag/LedgerPulse) | Reference implementation of payment reconciliation with idempotent posting and a transactional outbox |
+| [**azure-dotnet-terraform-blueprint**](https://github.com/pratikcghag/azure-dotnet-terraform-blueprint) | Terraform modules for a .NET app on Azure with SQL, Key Vault and a staging slot |
+
+---
+
+**Backend:** C#, ASP.NET Core, EF Core, SQL Server, PostgreSQL, xUnit, OpenTelemetry  
+**Frontend:** Blazor, React, Next.js, Angular, TypeScript  
+**Cloud:** Azure, Docker, Kubernetes, Terraform, Bicep, GitHub Actions
+
+I change old systems in small steps, and I prove each step with tests before moving on.
